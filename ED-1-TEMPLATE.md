@@ -90,6 +90,7 @@ Based on the information gathered through interaction with client, initial surve
 
 
 1.The machine should convey the collected wastes to the shore.
+
 2.The machine should have a GPS locator to get its location.
 
 |Problem definition version 1.3|
