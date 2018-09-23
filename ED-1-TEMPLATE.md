@@ -22,7 +22,7 @@
 |2|Should the machine have any GPS locator?|Establish Functions| 
 |3|The machine can carry a load of 1 ton waste.|        |
 
-##Obtain the information through basic survey and customer interaction and arrive at reqirement
+Obtain the information through basic survey and customer interaction and arrive at reqirement
 
 |sl.no|Observations and from Lit.survey|Requirements|
 |-----|--------------------------------|------------|
@@ -31,5 +31,14 @@
 |3|Based on the price of other machines|The machine should be priced between Rs. 2000000 to Rs. 3500000|
 |4|As there is huge amount of waste the machine should carry more weight|The machine should carry upto 1 ton of wastes|
 
+1.1Identify client's Objectives
+Step 1:Prepare a list of design objectives
+|sl.no|Objectives|
+|-----|----------|
+|1|The machine should cut and collect all kind of wastes.|
+|2|The machine should work efficiently.|
+|3|The machine should be user friendly and eco friendly.|
+|4|The machine should not exceed the price range.|
+|5|The machine should collect the waste and should convey it to the shoreline.|
 
 			
