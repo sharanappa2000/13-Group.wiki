@@ -21,4 +21,15 @@
 |1|How much depth should the machine clean?|       |
 |2|Should the machine have any GPS locator?|Establish Functions| 
 |3|The machine can carry a load of 1 ton waste.|        |
+
+#Obtain the information through basic survey and customer interaction and arrive at reqirement
+
+|sl.no|Observations and from Lit.survey|Requirements|
+|-----|--------------------------------|------------|
+|1|Based on the weight of other machines|The machine should weigh from 10 tons to 25 tons|
+|2|Based on the working time of other machines|The machine should work for 5 hours continuously|
+|3|Based on the price of other machines|The machine should be priced between Rs. 2000000 to Rs. 3500000|
+|4|As there is huge amount of waste the machine should carry more weight|The machine should carry upto 1 ton of wastes|
+
+
 			
