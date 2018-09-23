@@ -84,6 +84,9 @@ Based on the information gathered through interaction with client, initial surve
 2. The price should not exceed as per the requirement
 3. The machine should carry atleast 1 ton of waste.
 
+|Problem definition version 1.2                                                          |
+|----------------------------------------------------------------------------------------|
+|Design a machine which can machine clean the weed till the depth of 5 feet and should carry the waste of atleast 1 ton.|
 
 
 
