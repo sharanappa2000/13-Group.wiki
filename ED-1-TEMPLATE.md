@@ -8,6 +8,8 @@
 
 ## 3.Users:
 
+
+
 |sl.no|Questoins such as|This questions helps the desiger to|
 |-----|-----------------|-----------------------------------|
 |1|What is labour requirement to clean the lake?|   |
@@ -22,7 +24,7 @@
 |2|Should the machine have any GPS locator?|Establish Functions| 
 |3|The machine can carry a load of 1 ton waste.|        |
 
-Obtain the information through basic survey and customer interaction and arrive at reqirement
+## Obtain the information through basic survey and customer interaction and arrive at reqirement
 
 |sl.no|Observations and from Lit.survey|Requirements|
 |-----|--------------------------------|------------|
