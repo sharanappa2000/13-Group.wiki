@@ -74,9 +74,9 @@ Based on the information gathered through interaction with client, initial surve
 
  1.1 the problem definition is formulated as follow
 
-|Problem definition version1.1|
+|Problem definition version1.1                                                                 |
 |Design a machine which is efficient, affordable and stable. It should be user and eco friendly|
-|------------------------------------------------------------------|
+|----------------------------------------------------------------------------------------------|
 
 
 
