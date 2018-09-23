@@ -74,14 +74,14 @@
 ### Based on the information gathered through interaction with client, initial survey and completing phase
 
 
- ## 1.1 The problem definition is formulated as follow
+ ### 1.1 The problem definition is formulated as follow
 
 |Problem definition version1.1                                                                 |
 |----------------------------------------------------------------------------------------------|
 |Design a machine which is efficient, affordable and stable. It should be user and eco friendly|
 
 
-## 1.3 Identify constraints
+### 1.3 Identify constraints
 1. The machine should clean till the depth of 5 feet
 2. The price should not exceed as per the requirement
 3. The machine should carry atleast 1 ton of waste.
