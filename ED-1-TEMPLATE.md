@@ -59,7 +59,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 
 
-#Rank the objectives in order of decreasing value of importance and the list is
+Rank the objectives in order of decreasing value of importance and the list is
 
 
  
@@ -67,6 +67,22 @@ Priority among various objectives is set through a technique called Pair-wise Co
 2. Affordable
 3. Stability
 4.User and eco friendly
+
+
+Based on the information gathered through interaction with client, initial survey and completing phase
+
+
+ 1.1 the problem definition is formulated as follows
+
+
+|Problem definition version1.1|
+Design a machine which is efficient, affordable and stable. It should be user and eco friendly.
+|--------------------------------------------------------| 
+1.3 Identify constraints
+1. The machine should clean till the depth of 5 feet
+2. The price should not exceed as per the requirement
+3. The machine should carry atleast 1 ton of waste.
+
 
 
 
