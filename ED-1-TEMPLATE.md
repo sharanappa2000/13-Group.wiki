@@ -72,8 +72,8 @@ Rank the objectives in order of decreasing value of importance and the list is
 Based on the information gathered through interaction with client, initial survey and completing phase
 
 
- 1.1 the problem definition is formulated as follow
-|----------------------------------------------------------------------------------------------|
+ # 1.1 the problem definition is formulated as follow
+
 |Problem definition version1.1                                                                 |
 |----------------------------------------------------------------------------------------------|
 |Design a machine which is efficient, affordable and stable. It should be user and eco friendly|
