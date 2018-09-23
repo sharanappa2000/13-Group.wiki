@@ -55,4 +55,17 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |User and Eco friendly|0|--|1|1|
 |Affordable|0|0|--|0|
 |Stability|0|0|1|--|
+
+
+
+Rank the objectives in order of decreasing value of importance and the list is
+
+ 
+1. Efficiency
+2. Affordable
+3. Stability
+4.User and eco friendly
+
+
+
 	
