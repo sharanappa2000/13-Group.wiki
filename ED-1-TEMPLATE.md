@@ -47,9 +47,9 @@ Step 1:Prepare a list of design objectives
 |4|The machine should not exceed the price range.|
 |5|The machine should collect the waste and should convey it to the shoreline.|
 
-   1.2 Priority the identified design Objectives
+  ## 1.2 Priority the identified design Objectives
 
-Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
+### Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
 
 |Objectives|Efficiency|User and Eco Friendly|Affordable|Stability|
 |----------|-----------|--------------------|----------|---------|
@@ -61,7 +61,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 
 
-Rank the objectives in order of decreasing value of importance and the list is
+## Rank the objectives in order of decreasing value of importance and the list is
 
 
  
