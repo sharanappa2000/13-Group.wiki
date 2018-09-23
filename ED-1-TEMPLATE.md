@@ -71,7 +71,7 @@
 4.User and eco friendly
 
 
-###Based on the information gathered through interaction with client, initial survey and completing phase
+### Based on the information gathered through interaction with client, initial survey and completing phase
 
 
  ## 1.1 The problem definition is formulated as follow
