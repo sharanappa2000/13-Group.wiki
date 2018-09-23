@@ -13,3 +13,10 @@
 |1|What is labour requirement to clean the lake?|establish clients objectives|
 |2|What kind of waste is to be collected?|
 |3|What are the difficulties you face while cleaning?|
+|4| Are there any health problems while cleaning the lake?|   |
+|5|What cost do you expect if we design a product to clean the lake?|        |
+|1|What is the amount of waste to be collected?|###Identify constraints       |
+|2| Will it be a single type of waste?|        |
+|3|What is the area of the lake?|        |
+|1|How much depth should the machine clean?|       |
+			
