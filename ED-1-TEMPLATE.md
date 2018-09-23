@@ -2,11 +2,11 @@
 
 ## Unkal lake in hubli is suffering from various pollution issues. Hubballi-Dharwad Municipal Corporation is looking for a robot which automatically sails through and cleans the lake.
 
-## 1.Designes:Sharanappa,Satyaveer,Manju,Vijay
+### 1.Designes:Sharanappa,Satyaveer,Manju,Vijay
 
-## 2.Cleints:Prof.Kaushik sir
+### 2.Cleints:Prof.Kaushik sir
 
-## 3.Users:
+### 3.Users:
 
 
 
@@ -24,7 +24,7 @@
 |2|Should the machine have any GPS locator?|Establish Functions| 
 |3|The machine can carry a load of 1 ton waste.|        |
 
-## Obtain the information through basic survey and customer interaction and arrive at reqirement
+### Obtain the information through basic survey and customer interaction and arrive at reqirement
 
 |sl.no|Observations and from Lit.survey|Requirements|
 |-----|--------------------------------|------------|
@@ -34,10 +34,10 @@
 |4|As there is huge amount of waste the machine should carry more weight|The machine should carry upto 1 ton of wastes|
 
 
-1.1Identify client's Objectives
+### 1.1Identify client's Objectives
 
 
-Step 1:Prepare a list of design objectives
+### Step 1:Prepare a list of design objectives
 
 |sl.no|Objectives|
 |-----|----------|
@@ -47,7 +47,7 @@ Step 1:Prepare a list of design objectives
 |4|The machine should not exceed the price range.|
 |5|The machine should collect the waste and should convey it to the shoreline.|
 
-  ## 1.2 Priority the identified design Objectives
+ ### 1.2 Priority the identified design Objectives
 
 ### Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
 
@@ -61,7 +61,7 @@ Step 1:Prepare a list of design objectives
 
 
 
-## Rank the objectives in order of decreasing value of importance and the list is
+### Rank the objectives in order of decreasing value of importance and the list is
 
 
  
@@ -71,7 +71,7 @@ Step 1:Prepare a list of design objectives
 4.User and eco friendly
 
 
-Based on the information gathered through interaction with client, initial survey and completing phase
+###Based on the information gathered through interaction with client, initial survey and completing phase
 
 
  ## 1.1 The problem definition is formulated as follow
