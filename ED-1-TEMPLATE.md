@@ -1,4 +1,4 @@
-                                TEPLATE FOR PROBLEM DEFNITION
+#Phase 1:Problem formulation
 
 
 1.Designes:Sharanappa,Satyaveer,Manju,Vijay
