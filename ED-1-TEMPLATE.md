@@ -48,6 +48,7 @@ Step 1:Prepare a list of design objectives
    1.2 Priority the identified design Objectives
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
+
 |Objectives|Efficiency|User and Eco Friendly|Affordable|Stability|
 |----------|-----------|--------------------|----------|---------|
 |Objectives|Efficiency|User and Eco friendly|Affordable|Stability|
