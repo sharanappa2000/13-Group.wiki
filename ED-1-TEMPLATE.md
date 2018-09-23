@@ -32,7 +32,8 @@ Obtain the information through basic survey and customer interaction and arrive 
 |4|As there is huge amount of waste the machine should carry more weight|The machine should carry upto 1 ton of wastes|
 
 
-##1.1Identify client's Objectives
+#1.1Identify client's Objectives
+
 
 Step 1:Prepare a list of design objectives
 
