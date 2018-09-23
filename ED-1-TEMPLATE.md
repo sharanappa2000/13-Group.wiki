@@ -51,7 +51,6 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 |Objectives|Efficiency|User and Eco Friendly|Affordable|Stability|
 |----------|-----------|--------------------|----------|---------|
-|Objectives|Efficiency|User and Eco friendly|Affordable|Stability|
 |Efficiency|--|1|1|1|
 |User and Eco friendly|0|--|1|1|
 |Affordable|0|0|--|0|
