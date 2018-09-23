@@ -31,8 +31,11 @@ Obtain the information through basic survey and customer interaction and arrive 
 |3|Based on the price of other machines|The machine should be priced between Rs. 2000000 to Rs. 3500000|
 |4|As there is huge amount of waste the machine should carry more weight|The machine should carry upto 1 ton of wastes|
 
-1.1Identify client's Objectives
+
+##1.1Identify client's Objectives
+
 Step 1:Prepare a list of design objectives
+
 |sl.no|Objectives|
 |-----|----------|
 |1|The machine should cut and collect all kind of wastes.|
