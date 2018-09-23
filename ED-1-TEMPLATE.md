@@ -89,7 +89,7 @@ Based on the information gathered through interaction with client, initial surve
 |Design a machine which can machine clean the weed till the depth of 5 feet and should carry the waste of atleast 1 ton.|
 
 
-1.The machine should convey the collected wastes to the shore
+1.The machine should convey the collected wastes to the shore 
 2.The machine should have a GPS locator to get its location.
 
 |Problem definition version 1.3|
