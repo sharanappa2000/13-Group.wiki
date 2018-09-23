@@ -1,5 +1,6 @@
 # Phase 1:Problem formulation
 
+## Unkal lake in hubli is suffering from various pollution issues. Hubballi-Dharwad Municipal Corporation is looking for a robot which automatically sails through and cleans the lake.
 
 1.Designes:Sharanappa,Satyaveer,Manju,Vijay
 
@@ -7,4 +8,3 @@
 
 3.Users:
 
-4.Need statement:Unkal lake in Hubballi is suffering from various pollution 
